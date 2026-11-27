@@ -26,8 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [7 loại API phổ biến: phân biệt và cách chọn](https://dotrungquan.info/7-loai-api-pho-bien-phan-biet-va-cach-chon/) — 27/11/2026- [OPcache trên WordPress: kiểm tra hit rate và cấu hình](https://dotrungquan.info/opcache-wordpress-kiem-tra-va-cau-hinh/) — 26/11/2026- [Đọc log MySQL: 5 lỗi thường gặp và cách xử lý](https://dotrungquan.info/doc-log-mysql-5-loi-thuong-gap-va-cach-xu-ly/) — 26/11/2026- [Lỗi 503 WordPress do plugin: nguyên nhân và cách sửa](https://dotrungquan.info/loi-503-wordpress-do-plugin-cach-sua/) — 26/11/2026- [PHP 8.6 có gì mới, có nên nâng cấp không?](https://dotrungquan.info/php-8-6-co-gi-moi-co-nen-nang-cap-khong/) — 26/11/2026- [CVE-2026-135202: Backdoor 6 plugin WordPress bị chặn](https://dotrungquan.info/cve-2026-135202-backdoor-6-plugin-wordpress/) — 25/11/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
