@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Đỗ Trung Quân - Trưởng Phòng Kỹ thuật AZDIGI" width="100%"/>
+<img src="./assets/hero.svg" alt="Đỗ Trung Quân - Công tác tại CTY CP AZDIGI" width="100%"/>
 
 <br/>
 
