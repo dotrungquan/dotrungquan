@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [Nên lựa chọn Share Hosting hay VPS để chạy website](https://dotrungquan.info/nen-lua-chon-share-hosting-hay-vps/) — 28/11/2026- [ServerOS là gì? Quản lý nhiều VPS từ một panel](https://dotrungquan.info/serveros-la-gi-quan-ly-nhieu-vps-tu-mot-panel/) — 28/11/2026- [CVE-2026-125812: WP Rocket bị chiếm site từ xa](https://dotrungquan.info/cve-2026-125812-wp-rocket-bi-chiem-site-tu-xa/) — 28/11/2026- [CVE-2026-137702: Ghi đè bộ nhớ Exim trên cPanel](https://dotrungquan.info/cve-2026-137702-lo-hong-exim-tren-cpanel/) — 28/11/2026- [7 loại API phổ biến: phân biệt và cách chọn](https://dotrungquan.info/7-loai-api-pho-bien-phan-biet-va-cach-chon/) — 27/11/2026- [OPcache trên WordPress: kiểm tra hit rate và cấu hình](https://dotrungquan.info/opcache-wordpress-kiem-tra-va-cau-hinh/) — 26/11/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [CVE-2026-99362: NFS2ROOT cho root qua cổng 2049](https://dotrungquan.info/cve-2026-99362-nfs2root-cho-root-qua-cong-2049/) — 29/11/2026- [Website bị chèn link cờ bạc: tìm bằng WP-CLI và gỡ](https://dotrungquan.info/website-bi-chen-link-co-bac/) — 29/11/2026- [Nên lựa chọn Share Hosting hay VPS để chạy website](https://dotrungquan.info/nen-lua-chon-share-hosting-hay-vps/) — 28/11/2026- [ServerOS là gì? Quản lý nhiều VPS từ một panel](https://dotrungquan.info/serveros-la-gi-quan-ly-nhieu-vps-tu-mot-panel/) — 28/11/2026- [CVE-2026-125812: WP Rocket bị chiếm site từ xa](https://dotrungquan.info/cve-2026-125812-wp-rocket-bi-chiem-site-tu-xa/) — 28/11/2026- [CVE-2026-137702: Ghi đè bộ nhớ Exim trên cPanel](https://dotrungquan.info/cve-2026-137702-lo-hong-exim-tren-cpanel/) — 28/11/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
