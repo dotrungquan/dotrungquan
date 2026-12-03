@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [Unmanaged VPS là gì? Ưu và nhược điểm](https://dotrungquan.info/unmanaged-vps-la-gi/) — 01/12/2026- [Hướng dẫn cấu hình IP trên dịch vụ Seo Hosting AZDIGI](https://dotrungquan.info/huong-dan-cau-hinh-ip-tren-seo-hosting-azdigi/) — 30/11/2026- [CVE-2026-99362: NFS2ROOT cho root qua cổng 2049](https://dotrungquan.info/cve-2026-99362-nfs2root-cho-root-qua-cong-2049/) — 29/11/2026- [Website bị chèn link cờ bạc: tìm bằng WP-CLI và gỡ](https://dotrungquan.info/website-bi-chen-link-co-bac/) — 29/11/2026- [Nên lựa chọn Share Hosting hay VPS để chạy website](https://dotrungquan.info/nen-lua-chon-share-hosting-hay-vps/) — 28/11/2026- [ServerOS là gì? Quản lý nhiều VPS từ một panel](https://dotrungquan.info/serveros-la-gi-quan-ly-nhieu-vps-tu-mot-panel/) — 28/11/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Laravel Rust là gì? Nhanh hơn PHP 18 lần thật không?](https://dotrungquan.info/laravel-rust-la-gi-nhanh-hon-php-18-lan-that-khong/) — 02/12/2026- [Ngôn ngữ Rust là gì? Vì sao các ông lớn chuyển sang?](https://dotrungquan.info/ngon-ngu-rust-la-gi-vi-sao-cac-ong-lon-chuyen-sang/) — 02/12/2026- [Email Archives cPanel là gì? Xóa có mất thư không](https://dotrungquan.info/email-archives-cpanel-la-gi-xoa-co-mat-thu-khong/) — 02/12/2026- [CVE-2025-55182: RCE React2Shell, vá ngay](https://dotrungquan.info/cve-2025-55182-react2shell/) — 02/12/2026- [Unmanaged VPS là gì? Ưu và nhược điểm](https://dotrungquan.info/unmanaged-vps-la-gi/) — 01/12/2026- [Hướng dẫn cấu hình IP trên dịch vụ Seo Hosting AZDIGI](https://dotrungquan.info/huong-dan-cau-hinh-ip-tren-seo-hosting-azdigi/) — 30/11/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
