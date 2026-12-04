@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [Laravel Rust là gì? Nhanh hơn PHP 18 lần thật không?](https://dotrungquan.info/laravel-rust-la-gi-nhanh-hon-php-18-lan-that-khong/) — 02/12/2026- [Ngôn ngữ Rust là gì? Vì sao các ông lớn chuyển sang?](https://dotrungquan.info/ngon-ngu-rust-la-gi-vi-sao-cac-ong-lon-chuyen-sang/) — 02/12/2026- [Email Archives cPanel là gì? Xóa có mất thư không](https://dotrungquan.info/email-archives-cpanel-la-gi-xoa-co-mat-thu-khong/) — 02/12/2026- [CVE-2025-55182: RCE React2Shell, vá ngay](https://dotrungquan.info/cve-2025-55182-react2shell/) — 02/12/2026- [Unmanaged VPS là gì? Ưu và nhược điểm](https://dotrungquan.info/unmanaged-vps-la-gi/) — 01/12/2026- [Hướng dẫn cấu hình IP trên dịch vụ Seo Hosting AZDIGI](https://dotrungquan.info/huong-dan-cau-hinh-ip-tren-seo-hosting-azdigi/) — 30/11/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [CVE-2026-143862: ProFTPD xác thực sai, vá ngay](https://dotrungquan.info/cve-2026-143862-proftpd-xac-thuc-sai/) — 04/12/2026- [Tauri là gì? Viết app desktop bằng Rust](https://dotrungquan.info/tauri-la-gi-viet-app-desktop-bang-rust/) — 04/12/2026- [Học Rust từ đâu, cho người đã biết PHP/Python](https://dotrungquan.info/hoc-rust-tu-dau-cho-nguoi-da-biet-php-python/) — 04/12/2026- [Rust và bảo mật: vì sao các ông lớn chuyển sang](https://dotrungquan.info/rust-bao-mat-vi-sao-cac-ong-lon-chuyen-sang/) — 04/12/2026- [Rust với Laravel: 3 cách đưa Rust vào app PHP đang chạy](https://dotrungquan.info/rust-voi-laravel-3-cach-dua-rust-vao-app-php/) — 04/12/2026- [Xây API web bằng Axum từ con số 0](https://dotrungquan.info/xay-api-web-bang-axum-tu-con-so-0/) — 04/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
