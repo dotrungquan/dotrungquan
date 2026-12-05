@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [CVE-2026-143862: ProFTPD xác thực sai, vá ngay](https://dotrungquan.info/cve-2026-143862-proftpd-xac-thuc-sai/) — 04/12/2026- [Tauri là gì? Viết app desktop bằng Rust](https://dotrungquan.info/tauri-la-gi-viet-app-desktop-bang-rust/) — 04/12/2026- [Học Rust từ đâu, cho người đã biết PHP/Python](https://dotrungquan.info/hoc-rust-tu-dau-cho-nguoi-da-biet-php-python/) — 04/12/2026- [Rust và bảo mật: vì sao các ông lớn chuyển sang](https://dotrungquan.info/rust-bao-mat-vi-sao-cac-ong-lon-chuyen-sang/) — 04/12/2026- [Rust với Laravel: 3 cách đưa Rust vào app PHP đang chạy](https://dotrungquan.info/rust-voi-laravel-3-cach-dua-rust-vao-app-php/) — 04/12/2026- [Xây API web bằng Axum từ con số 0](https://dotrungquan.info/xay-api-web-bang-axum-tu-con-so-0/) — 04/12/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Lỗ hổng Zimbra giữ quyền truy cập sau khi đổi mật khẩu](https://dotrungquan.info/lo-hong-zimbra-doi-mat-khau-van-mat-mailbox/) — 05/12/2026- [Actix-web vs Axum: chọn framework web Rust nào](https://dotrungquan.info/actix-web-vs-axum-chon-framework-web-rust-nao/) — 05/12/2026- [Chrome ngừng tin cậy chứng chỉ P-256 từ 15/03/2027](https://dotrungquan.info/chrome-ngung-tin-cay-chung-chi-p-256/) — 05/12/2026- [REST API Rust với PostgreSQL và JWT](https://dotrungquan.info/rest-api-rust-postgresql-jwt/) — 05/12/2026- [CVE-2026-143862: ProFTPD xác thực sai, vá ngay](https://dotrungquan.info/cve-2026-143862-proftpd-xac-thuc-sai/) — 04/12/2026- [Tauri là gì? Viết app desktop bằng Rust](https://dotrungquan.info/tauri-la-gi-viet-app-desktop-bang-rust/) — 04/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
