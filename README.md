@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [CVE-2026-87887: Acronis Backup bị khai thác, vá ngay](https://dotrungquan.info/cve-2026-87887-acronis-backup-bi-khai-thac/) — 05/12/2026- [WebSocket với Rust: xây chat realtime bằng Axum](https://dotrungquan.info/websocket-rust-chat-realtime-bang-axum/) — 05/12/2026- [Lỗ hổng Zimbra giữ quyền truy cập sau khi đổi mật khẩu](https://dotrungquan.info/lo-hong-zimbra-doi-mat-khau-van-mat-mailbox/) — 05/12/2026- [Actix-web vs Axum: chọn framework web Rust nào](https://dotrungquan.info/actix-web-vs-axum-chon-framework-web-rust-nao/) — 05/12/2026- [Chrome ngừng tin cậy chứng chỉ P-256 từ 15/03/2027](https://dotrungquan.info/chrome-ngung-tin-cay-chung-chi-p-256/) — 05/12/2026- [REST API Rust với PostgreSQL và JWT](https://dotrungquan.info/rest-api-rust-postgresql-jwt/) — 05/12/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Leptos Rust: frontend web bằng Rust &lpar;WASM&rpar;](https://dotrungquan.info/leptos-rust-frontend-web-wasm/) — 06/12/2026- [Deploy app Rust lên VPS với Docker, Nginx, systemd](https://dotrungquan.info/deploy-rust-len-vps/) — 06/12/2026- [CVE-2026-87887: Acronis Backup bị khai thác, vá ngay](https://dotrungquan.info/cve-2026-87887-acronis-backup-bi-khai-thac/) — 05/12/2026- [WebSocket với Rust: xây chat realtime bằng Axum](https://dotrungquan.info/websocket-rust-chat-realtime-bang-axum/) — 05/12/2026- [Lỗ hổng Zimbra giữ quyền truy cập sau khi đổi mật khẩu](https://dotrungquan.info/lo-hong-zimbra-doi-mat-khau-van-mat-mailbox/) — 05/12/2026- [Actix-web vs Axum: chọn framework web Rust nào](https://dotrungquan.info/actix-web-vs-axum-chon-framework-web-rust-nao/) — 05/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
