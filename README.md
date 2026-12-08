@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [Profiling và tối ưu Rust: flamegraph, cargo bench](https://dotrungquan.info/profiling-rust-flamegraph-cargo-bench/) — 08/12/2026- [Quản lý bộ nhớ Rust: Box, Rc, Arc, Mutex](https://dotrungquan.info/quan-ly-bo-nho-rust-box-rc-arc-mutex/) — 07/12/2026- [Tokio async Rust giải thích đơn giản](https://dotrungquan.info/tokio-async-rust-giai-thich-don-gian/) — 07/12/2026- [Viết daemon Linux bằng Rust với systemd](https://dotrungquan.info/viet-daemon-linux-bang-rust-voi-systemd/) — 07/12/2026- [Xác thực trong Rust: JWT, session và OAuth2](https://dotrungquan.info/xac-thuc-trong-rust-jwt-session-oauth2/) — 06/12/2026- [Leptos Rust: frontend web bằng Rust &lpar;WASM&rpar;](https://dotrungquan.info/leptos-rust-frontend-web-wasm/) — 06/12/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Rust trong Linux kernel: viết module đầu tiên](https://dotrungquan.info/rust-trong-linux-kernel-viet-module-dau-tien/) — 08/12/2026- [Viết tool hệ thống của riêng mình: bản top mini bằng Rust](https://dotrungquan.info/viet-tool-he-thong-rust-ban-top-mini/) — 08/12/2026- [Profiling và tối ưu Rust: flamegraph, cargo bench](https://dotrungquan.info/profiling-rust-flamegraph-cargo-bench/) — 08/12/2026- [Quản lý bộ nhớ Rust: Box, Rc, Arc, Mutex](https://dotrungquan.info/quan-ly-bo-nho-rust-box-rc-arc-mutex/) — 07/12/2026- [Tokio async Rust giải thích đơn giản](https://dotrungquan.info/tokio-async-rust-giai-thich-don-gian/) — 07/12/2026- [Viết daemon Linux bằng Rust với systemd](https://dotrungquan.info/viet-daemon-linux-bang-rust-voi-systemd/) — 07/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
