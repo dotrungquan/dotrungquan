@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [Rust trong Linux kernel: viết module đầu tiên](https://dotrungquan.info/rust-trong-linux-kernel-viet-module-dau-tien/) — 08/12/2026- [Viết tool hệ thống của riêng mình: bản top mini bằng Rust](https://dotrungquan.info/viet-tool-he-thong-rust-ban-top-mini/) — 08/12/2026- [Profiling và tối ưu Rust: flamegraph, cargo bench](https://dotrungquan.info/profiling-rust-flamegraph-cargo-bench/) — 08/12/2026- [Quản lý bộ nhớ Rust: Box, Rc, Arc, Mutex](https://dotrungquan.info/quan-ly-bo-nho-rust-box-rc-arc-mutex/) — 07/12/2026- [Tokio async Rust giải thích đơn giản](https://dotrungquan.info/tokio-async-rust-giai-thich-don-gian/) — 07/12/2026- [Viết daemon Linux bằng Rust với systemd](https://dotrungquan.info/viet-daemon-linux-bang-rust-voi-systemd/) — 07/12/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [WordPress 7.2 có gì mới? Theme Ipsum, Notes và 5 thay đổi đáng chú ý](https://dotrungquan.info/wordpress-7-2-co-gi-moi-theme-ipsum-notes/) — 09/12/2026- [journalctl là gì? Cách xem log Linux để xử lý sự cố](https://dotrungquan.info/journalctl-la-gi-cach-xem-log-linux/) — 09/12/2026- [Rust trong Linux kernel: viết module đầu tiên](https://dotrungquan.info/rust-trong-linux-kernel-viet-module-dau-tien/) — 08/12/2026- [Viết tool hệ thống của riêng mình: bản top mini bằng Rust](https://dotrungquan.info/viet-tool-he-thong-rust-ban-top-mini/) — 08/12/2026- [Profiling và tối ưu Rust: flamegraph, cargo bench](https://dotrungquan.info/profiling-rust-flamegraph-cargo-bench/) — 08/12/2026- [Quản lý bộ nhớ Rust: Box, Rc, Arc, Mutex](https://dotrungquan.info/quan-ly-bo-nho-rust-box-rc-arc-mutex/) — 07/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
