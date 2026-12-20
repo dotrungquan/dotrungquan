@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [PHP vá 15 lỗ hổng, 5 lỗ Critical cần cấu hình lạ](https://dotrungquan.info/lo-hong-php-15-cve-thang-12-2026/) — 18/12/2026- [Solid Security là gì? Hướng dẫn cài đặt và setup](https://dotrungquan.info/solid-security-huong-dan-cai-dat/) — 15/12/2026- [Email tên miền miễn phí: 5 lựa chọn còn dùng được](https://dotrungquan.info/email-ten-mien-mien-phi/) — 14/12/2026- [LangBot là gì? Đưa AI vào Telegram, Discord, Slack](https://dotrungquan.info/langbot-la-gi-bot-ai-ma-nguon-mo/) — 12/12/2026- [OpenWorker của Andrew Ng: trợ lý AI chạy trên máy bạn](https://dotrungquan.info/openworker-andrew-ng-tro-ly-ai/) — 11/12/2026- [CloudLinux Isolates là gì và cách bật trên cPanel](https://dotrungquan.info/cloudlinux-isolates-cach-ly-tung-website-cpanel/) — 11/12/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Khắc phục hiển thị Website Name trên Google](https://dotrungquan.info/khac-phuc-hien-thi-website-name-tren-google/) — 20/12/2026- [File HAR là gì? Cách xuất và kiểm tra](https://dotrungquan.info/file-har-la-gi-cach-xuat-va-kiem-tra/) — 20/12/2026- [PHP vá 15 lỗ hổng, 5 lỗ Critical cần cấu hình lạ](https://dotrungquan.info/lo-hong-php-15-cve-thang-12-2026/) — 18/12/2026- [Solid Security là gì? Hướng dẫn cài đặt và setup](https://dotrungquan.info/solid-security-huong-dan-cai-dat/) — 15/12/2026- [Email tên miền miễn phí: 5 lựa chọn còn dùng được](https://dotrungquan.info/email-ten-mien-mien-phi/) — 14/12/2026- [LangBot là gì? Đưa AI vào Telegram, Discord, Slack](https://dotrungquan.info/langbot-la-gi-bot-ai-ma-nguon-mo/) — 12/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
