@@ -26,7 +26,7 @@
 
 ## Bài viết mới trên blog
 
-<!-- BLOG-POST-LIST:START -->- [Kiểm tra chứng chỉ SSL bằng openssl](https://dotrungquan.info/kiem-tra-chung-chi-ssl-bang-openssl/) — 21/12/2026- [Imunify360 chặn IP 10 ngày vì CAPTCHA_DOS_ALERT](https://dotrungquan.info/imunify360-chan-ip-captcha-dos-alert/) — 21/12/2026- [Khắc phục hiển thị Website Name trên Google](https://dotrungquan.info/khac-phuc-hien-thi-website-name-tren-google/) — 20/12/2026- [File HAR là gì? Cách xuất và kiểm tra](https://dotrungquan.info/file-har-la-gi-cach-xuat-va-kiem-tra/) — 20/12/2026- [PHP vá 15 lỗ hổng, 5 lỗ Critical cần cấu hình lạ](https://dotrungquan.info/lo-hong-php-15-cve-thang-12-2026/) — 18/12/2026- [Solid Security là gì? Hướng dẫn cài đặt và setup](https://dotrungquan.info/solid-security-huong-dan-cai-dat/) — 15/12/2026<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Tạo Google OAuth Client ID cho rclone](https://dotrungquan.info/tao-google-oauth-client-id-rclone/) — 22/12/2026- [Kiểm tra chứng chỉ SSL bằng openssl](https://dotrungquan.info/kiem-tra-chung-chi-ssl-bang-openssl/) — 21/12/2026- [Imunify360 chặn IP 10 ngày vì CAPTCHA_DOS_ALERT](https://dotrungquan.info/imunify360-chan-ip-captcha-dos-alert/) — 21/12/2026- [Khắc phục hiển thị Website Name trên Google](https://dotrungquan.info/khac-phuc-hien-thi-website-name-tren-google/) — 20/12/2026- [File HAR là gì? Cách xuất và kiểm tra](https://dotrungquan.info/file-har-la-gi-cach-xuat-va-kiem-tra/) — 20/12/2026- [PHP vá 15 lỗ hổng, 5 lỗ Critical cần cấu hình lạ](https://dotrungquan.info/lo-hong-php-15-cve-thang-12-2026/) — 18/12/2026<!-- BLOG-POST-LIST:END -->
 
 ## Chứng chỉ
 
